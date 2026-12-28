@@ -1,0 +1,8 @@
+/* one short line, like a drop on wet glass */
+:root { --water: #cfe6f2; --night: #17232b; font-size: clamp(11px, 1.48vh, 32px); }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: transparent; overflow: hidden; }
+body { font-family: "Segoe UI", "Noto Sans", system-ui, sans-serif; user-select: none; }
+#toast { position: absolute; left: 50%; top: 9vh; max-width: 60vw; padding: .6rem 1.4rem .7rem; border-radius: 1.4rem 1.4rem 1.4rem .35rem; transform: translate(-50%, -1rem); background: var(--water); color: var(--night); font-size: 1.3rem; font-weight: 600; text-align: center; opacity: 0; transition: opacity .2s, transform .3s; pointer-events: none; }
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { #toast { transition: opacity .2s; } }
